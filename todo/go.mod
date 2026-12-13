@@ -1,3 +1,3 @@
-module todo-app
+module github.com/ranjit1024/go_server
 
-go 1.25
+go 1.25.1
