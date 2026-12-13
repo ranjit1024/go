@@ -4,7 +4,8 @@ import "concepts/internal/runner"
 
 func main() {
 	runner.Run(map[string]func(){
-		"env": demo_env,
-		"log": demo_log,
+		"env":    demo_env,
+		"log":    demo_log,
+		"client": httpClient,
 	})
 }
