@@ -20,4 +20,4 @@ func read_file() {
 		line := scanner.Text()
 		fmt.Println(line)
 	}
-}
+}  
