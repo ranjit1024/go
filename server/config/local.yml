@@ -1,2 +1,4 @@
 env: "dev"
 database: "storage/storage.db"
+http_server:
+  address: "localhost:3000"
