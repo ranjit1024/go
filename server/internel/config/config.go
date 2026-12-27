@@ -18,9 +18,7 @@ type Config struct {
 
 func MustLoad() {
 	var configPath string
-
 	configPath = os.Getenv("CONFIG_PATH")
-
 	if configPath == "" {
 		flags := flag.String("config", "", "path to the configration file")
 		flag.Parse()
@@ -30,4 +28,9 @@ func MustLoad() {
 			log.Fatal("Config path is not set")
 		}
 	}
+
+	if _, err := os.Stat(configPath); os.IsNotExist(err) {
+		log.Fatal("Config file does not exis")
+	}
+
 }
