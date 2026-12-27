@@ -5,7 +5,7 @@ type HTTPServer struct {
 }
 
 type Config struct {
-	Env         string `env:string`
-	StoragePath string
-	HTTPServer  HTTPServer
+	Env         string     `yaml:"env" env:"Env" env-required:"true" env-default:"production"`
+	StoragePath string     `yaml:"storage_path" env-required:"true"`
+	HTTPServer  HTTPServer `yaml:"http_server"`
 }
